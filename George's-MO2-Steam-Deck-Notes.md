@@ -14,7 +14,7 @@ Plugins for the MO2-under-wine issue where nxm links don't work, for working wit
 Like Mod Version Fixer, but parses version info according to filenames instead of just applying current nexus metadata
 
 ##### [WIP] MO2 File Watcher Auto-Installer
-Configurable auto-install utility for convenience when nxm linking doesn't work.
+Configurable auto-install utility for convenience when nxm linking doesn't work.  
 &nbsp;
 
 #### [Coming Soon] My Steam Deck mo2-linux-installer wrapper(s)
